@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu | Brew Bliss</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #5d3a00;
+      color: #fff;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .menu-section {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .menu-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #5d3a00;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .menu-item {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .menu-item h3 {
+      color: #5d3a00;
+      margin-bottom: 0.5rem;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #b87333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #5d3a00;
+      color: #fff;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Brew Bliss</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index1.html">Menu</a></li>
+        <li><a href="index2.html">About</a></li>
+        <li><a href="index3.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Espresso</h3>
+        <p>Strong and bold single shot of bliss.</p>
+        <p class="price">₹120</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cappuccino</h3>
+        <p>Espresso with frothy milk and love.</p>
+        <p class="price">₹150</p>
+      </div>
+      <div class="menu-item">
+        <h3>Latte</h3>
+        <p>Smooth blend with extra milk.</p>
+        <p class="price">₹160</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cold Coffee</h3>
+        <p>Chilled, creamy & sweet.</p>
+        <p class="price">₹140</p>
+      </div>
+      <div class="menu-item">
+        <h3>Chocolate Muffin</h3>
+        <p>Perfect with your coffee.</p>
+        <p class="price">₹80</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Brew Bliss. All rights reserved.</p>
+  </footer>
+</body>
+</html>
